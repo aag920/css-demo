@@ -1,0 +1,32 @@
+h1 {
+  color: blue !important;
+}
+
+* {
+  margin: 0;
+}
+.big-text {
+  font-size: 70px;
+  color: black;
+}
+
+.content-container {
+  border: 5px solid green;
+  border-left: 10px solid green;
+  border-right: 10px solid green;
+  /*padding: 40px; this style sets 40px on ALL sides*/
+  /*padding: 20px 40px; this style sets the top and bottom margin to 20px, and the left and right to 40px*/
+  padding: 10px 20px 30px 40px;
+
+  margin-bottom: 10px;
+}
+
+.marketing-text {
+  color: orange !important;
+  font-size: 30px;
+}
+
+#special {
+  color: red;
+  font-family: "Courier New", Courier, monospace;
+}
